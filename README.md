@@ -1,0 +1,41 @@
+# VicOne Europe Review Dashboard
+
+Private local dashboard for bi-weekly Europe team and leadership reviews.
+
+## Files
+
+- `index.html` — dashboard UI and interactions.
+- `data.js` — **canonical data source**. Edit this file; all views reuse it.
+
+## Use
+
+Open `index.html` locally in a browser. No server, login, network connection or synchronization is required.
+
+Add records to `data.js` using these fields where relevant:
+
+```js
+{
+  name: "Account or project name",
+  status: "On track | At risk | Blocked | Not started",
+  classification: "confirmed | reported | proposal | unknown",
+  summary: "Short current update",
+  contact: "Only if source-backed; otherwise omit",
+  nextAction: "Next action",
+  owner: "Owner",
+  date: "YYYY-MM-DD or explicit unknown",
+  source: "File, note, CRM export or meeting date",
+  reviewDate: "YYYY-MM-DD",
+  notes: "Supporting detail",
+  revisionHistory: "What changed and when"
+}
+```
+
+Do not infer deal values, CRM stages, commitments or missing contacts. Keep research coverage in `campaigns` or `partnerships`; keep commercial/outreach records separate and source-backed.
+
+## Tested interactions
+
+The dashboard includes responsive CSS for desktop/mobile layouts, tab navigation, searchable/filterable cards, expandable supporting detail, focused Meeting view, previous/next buttons, keyboard navigation (`←`, `→`, `E`), TXT meeting brief export, JSON snapshot export and CSV action-list export.
+
+## Next update workflow
+
+When source materials are provided, update this existing `data.js` file and reopen `index.html`; do not create a second dashboard version.
