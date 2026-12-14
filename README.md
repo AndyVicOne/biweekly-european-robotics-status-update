@@ -42,6 +42,8 @@ The current visual system is adapted from the supplied `marketing-slide.zip` plu
 
 The dashboard still answers the CEO-review questions directly: What changed? What progressed? What is the future opportunity or consequence? What happens next? It separates internal commitments and working consensus from customer/commercial commitments, and includes a feedback slot for Max.
 
-## Next update workflow
+## Refresh workflow
 
-When source materials are provided, update this existing `data.js` file and reopen `index.html`; do not create a second dashboard version.
+The header includes **Refresh via Hermes**. When the dashboard is opened inside Hermes, the button sends a read-only refresh request for MyGraph (email, calendar and Teams) and HubSpot. Hermes must have the authorized VicOne-Pilot MCP connections available; the standalone GitHub Pages page cannot access MCP directly. The refresh request must update the existing `data.js`, preserve provenance/classifications, and avoid sending messages or changing CRM records.
+
+No recurring heartbeat job is configured yet because this session is running under the default Hermes profile, while the requested MyGraph/HubSpot access is described as belonging to the VicOne-Pilot profile.
