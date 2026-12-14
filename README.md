@@ -36,6 +36,10 @@ Do not infer deal values, CRM stages, commitments or missing contacts. Keep rese
 
 The dashboard includes responsive CSS for desktop/mobile layouts, tab navigation, searchable/filterable cards, expandable supporting detail, focused Meeting view, previous/next buttons, keyboard navigation (`←`, `→`, `E`), TXT meeting brief export, JSON snapshot export and CSV action-list export.
 
+## Review structure
+
+The dashboard has been updated to answer the CEO-review questions directly: What changed? What progressed? What is the future opportunity or consequence? What happens next? It also separates internal commitments and working consensus from customer/commercial commitments, and includes a feedback slot for Max.
+
 ## Next update workflow
 
 When source materials are provided, update this existing `data.js` file and reopen `index.html`; do not create a second dashboard version.
