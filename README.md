@@ -38,7 +38,9 @@ The dashboard includes responsive CSS for desktop/mobile layouts, tab navigation
 
 ## Review structure
 
-The dashboard has been updated to answer the CEO-review questions directly: What changed? What progressed? What is the future opportunity or consequence? What happens next? It also separates internal commitments and working consensus from customer/commercial commitments, and includes a feedback slot for Max.
+The current visual system is adapted from the supplied `marketing-slide.zip` plugin: VicOne dark content background, Inter typography, red/purple gradient accents, muted blue secondary text, strong-statement section bars and translucent card treatment. The plugin is used as a visual reference; no slide-template pages are embedded into the HTML dashboard.
+
+The dashboard still answers the CEO-review questions directly: What changed? What progressed? What is the future opportunity or consequence? What happens next? It separates internal commitments and working consensus from customer/commercial commitments, and includes a feedback slot for Max.
 
 ## Next update workflow
 

@@ -14,7 +14,7 @@ window.VICONE_DATA = {
     lastUpdated: "2026-12-14",
     dataOwner: "Andrew Kolisnyk",
     confidentiality: "Private — local use only",
-    brandNote: "VicOne wordmark and restrained navy/teal palette; replace with approved brand assets when provided."
+    brandNote: "Visual system adapted from the supplied marketing-slide plugin: VicOne dark content background, Inter typography, red/purple gradient accent, muted blue secondary text, card grid and strong-statement section bars."
   },
   overview: {
     priorities: [
@@ -107,7 +107,7 @@ window.VICONE_DATA = {
     { title: "Validate Radeis pilot gates for one robot family and one release", status: "Not started", classification: "proposal", detail: "Proposed H1 2027 pilot: measure gap versus native QA and agree a priced next step.", owner: "Andrew Kolisnyk", date: "H1 2027 (proposal)", source: "VicOne Robotics Market Focus — Intralogistics, slide 3", reviewDate: "2026-12-01" }
   ],
   revisionHistory: [
-    { date: "2026-12-14", author: "Andrew Kolisnyk", change: "Updated account ownership: Actemium assigned to Thierry Kolton; NXP and California Robotics assigned to Johan Veenstra.", classification: "reported", source: "User instruction, 14 Dec 2026" },
+    { date: "2026-12-14", author: "Andrew Kolisnyk", change: "Rebuilt the dashboard visual system from the supplied marketing-slide plugin: dark VicOne content background, Inter fonts, red/purple gradient, strong-statement section bars and translucent card treatment.", classification: "confirmed", source: "Downloads/marketing-slide.zip; marketing-slide theme map and template catalog" },
     { date: "2026-12-14", author: "Andrew Kolisnyk", change: "Applied Andy&Willy transcript advice and Teams updates: simplified review framing, added ABB Robotics and TrendAI concept leads, assigned Thierry to ADP/EDF/Accenture/Capgemini/xmotion, and added source-backed comments and next steps.", classification: "reported", source: "Andy&Willy 1_1 meeting (3).vtt; Teams chats and Rob0t1 channel posts, 14 Dec 2026" },
     { date: "2026-12-01", author: "Andrew Kolisnyk", change: "Updated from revised CEO status deck: added Bosch Robotics, NDA-pending status, mid-January PoC scope, contact-count change from 11 to 12, and latest meeting comments/actions.", classification: "reported", source: "VicOne Robotics Europe — CEO Biweekly Status (1 Dec 2026) (1).pptx" },
     { date: "2026-12-01", author: "Andrew Kolisnyk", change: "Ingested CEO biweekly status, sales motions and intralogistics market-focus decks; populated Europe review data for today's CEO/team meeting.", classification: "reported", source: "Three supplied PPTX files" },
